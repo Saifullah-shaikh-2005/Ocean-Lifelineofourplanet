@@ -1,0 +1,121 @@
+/* main */
+.pacific-card {
+    max-width: 700px;
+    margin: 30px auto;
+    background: #f8fcfb;
+    border: 1px solid #e0eeeb;
+    border-radius: 22px;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    color: #244b50;
+    box-shadow: 0 12px 35px rgba(30, 80, 80, 0.08);
+}
+
+.ocean-image {
+    height: 190px;
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(10, 45, 60, 0.05),
+            rgba(10, 45, 60, 0.35)
+        ),
+        url("https://images.unsplash.com/photo-1518837695005-2083093ee35b")
+        center 55% / cover;
+    position: relative;
+}
+
+.ocean-tag {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    background: rgba(255,255,255,0.85);
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #245d68;
+}
+
+.ocean-content {
+    padding: 25px;
+}
+
+.small-title {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #83a9a5;
+    font-weight: 600;
+}
+
+.ocean-content h2 {
+    font-size: 32px;
+    margin: 10px 0;
+    color: #164b55;
+}
+
+.description {
+    color: #718d8c;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.ocean-stats {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.ocean-stats div {
+    flex: 1;
+    min-width: 120px;
+    background: #edf6f4;
+    padding: 15px 10px;
+    border-radius: 14px;
+}
+
+.ocean-stats h3 {
+    color: #277d83;
+    font-size: 19px;
+    margin: 0 0 6px;
+}
+
+.ocean-stats p {
+    color: #829e9a;
+    font-size: 12px;
+    margin: 0;
+}
+
+.key-points {
+    border-top: 1px solid #e2eeeb;
+    padding-top: 15px;
+}
+
+.key-points h3 {
+    color: #24545b;
+    font-size: 17px;
+}
+
+.key-points ul {
+    padding-left: 20px;
+    color: #668481;
+    line-height: 2;
+    font-size: 13px;
+}
+
+.ocean-footer {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #91b4ae;
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* image */
+.Pacific-in2{
+    height: 200px;
+    width: 650px;
+    border-radius: 10px;
+    
+}
